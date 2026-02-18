@@ -1,0 +1,8 @@
+Artificial intelligence is transforming modern technology.
+Neural networks are inspired by the structure of the human brain.
+Information retrieval systems rank documents based on relevance.
+Machine learning models improve through training on data.
+Deep learning enables powerful image and text understanding.
+Search engines use vector embeddings to compare text meaning.
+Natural language processing allows computers to understand language.
+Cosine similarity is commonly used to compare text embeddings.
